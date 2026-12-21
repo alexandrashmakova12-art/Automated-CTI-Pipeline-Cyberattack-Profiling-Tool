@@ -1,7 +1,7 @@
 {
     "name": "Профілі атак на ОПК України (CERT-UA)",
     "versions": {
-        "attack": "19",
+        "attack": "20",
         "navigator": "5.3.0",
         "layer": "4.5"
     },
