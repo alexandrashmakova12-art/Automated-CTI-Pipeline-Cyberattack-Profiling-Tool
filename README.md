@@ -81,24 +81,4 @@ From an initial dataset of **145 CERT-UA reports**, the pipeline isolated **36 h
 ├── requirements.txt            # Python dependencies
 └── README.md
 
-Usage
-Clone the repository:
 
-Bash
-git clone [https://github.com/](https://github.com/)<your-username>/<repo-name>.git
-cd <repo-name>
-Install dependencies:
-
-Bash
-pip install -r requirements.txt
-Run the pipeline sequentially:
-
-Bash
-python api_prot.py
-python filter_v2.py
-python cluster.py
-Visualize results:
-
-Open dendrogram_profiles.png to inspect the clustering tree.
-
-Upload mitre_opk_layer.json to the MITRE ATT&CK Navigator (Open Existing Layer → Upload from local).
